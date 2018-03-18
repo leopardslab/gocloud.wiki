@@ -1,0 +1,1 @@
+![](https://github.com/cloudlibz/gocloud/blob/master/assets/gocloudarchitecture.png)
